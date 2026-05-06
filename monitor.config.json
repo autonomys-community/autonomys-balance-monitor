@@ -1,0 +1,25 @@
+{
+  "subsidyThreshold": 100,
+  "accounts": [
+    { "address": "5Cexf1UVrRGegizEGAajKt8DpP48oRBywZaQNf3ZsYmUa58F", "genesisPrefundId": 1 },
+    { "address": "5CzGfNdqF7a2Uw7XbHFZPpEEhcWb2VSNxJQwcm4okacLZbfM", "genesisPrefundId": 2 },
+    { "address": "5D5AFAvPWExb8Qeh6fUMpfxGSd4hMRHpA7XwFQXevoLMag6R", "genesisPrefundId": 3 },
+    { "address": "5D5ThbdTTU6ZaiiHxzsFEbtXTFWvYaoemgSGj23vvLcpiBy4", "genesisPrefundId": 4 },
+    { "address": "5DF42HsoJ1XP7NpvxXmyXhuSyvgLnoKwapSvXJUbEj4Vdktz", "genesisPrefundId": 5 },
+    { "address": "5DJmTMnKqLRSSfqSGWtEwkw3gwmMmEa2SgGMC8YJ6yL8modj", "genesisPrefundId": 6, "autoDriveSubsidyId": 1 },
+    { "address": "5DX6L9Xk7RLf6JZzK4tSwQ8pd8JqFDDQFYfJvcVHyqmt77Yh", "genesisPrefundId": 7, "autoDriveSubsidyId": 2 },
+    { "address": "5DwE3TMzkTGMP5itJfLUPQnQNPZqhTWRvzevtzuKERLR43Up", "genesisPrefundId": 8, "autoDriveSubsidyId": 3 },
+    { "address": "5ECBRujtdPXYHxJJmziURgnm9AHxVAnT8XQ6DXok9T8LwSF7", "genesisPrefundId": 9, "autoDriveSubsidyId": 4 },
+    { "address": "5ELXumWmeq3eNUz63f4Cotg1VdUEeWD5RXaQAret7KDbUYL4", "genesisPrefundId": 10 },
+    { "address": "5EXWEJu2MtFXmdWruriWKb6jnEmcvchFYkiDFJfubXPbkfYe", "genesisPrefundId": 11 },
+    { "address": "5ExswA3depeFLdNcecGn4EqfwbjTGAuzqdEvu3H1kbngTRVq", "genesisPrefundId": 12, "autoDriveSubsidyId": 5 },
+    { "address": "5FnfzyPZiBafVVzg6BwDj35nfQGXggYGKdsJAjbnt2BfshtA", "genesisPrefundId": 13 },
+    { "address": "5FqT49AQqj1oTMDTWEHiUogyDjBFVMr8u7FkXKysYhtMExtj", "genesisPrefundId": 14 },
+    { "address": "5FsgE9EJvG1PY8b7pkTRpVEM7GZVW8zxQM8o5cLbPLyeArUb", "genesisPrefundId": 15 },
+    { "address": "5G7Mrb8CBxUkAmqeLWoizn3EEta4karz4s13EggmnWFvHrqx", "genesisPrefundId": 16, "autoDriveSubsidyId": 6 },
+    { "address": "5GT66VzFLyK9g3CYsgwnFmCsmdVdpYPhHZR7Skkip4nb5j8n", "genesisPrefundId": 17 },
+    { "address": "5HRFhug4su7KqgN5Fxqn7Tk1LURPm2wUnSiitxYHMT8MAHk3", "genesisPrefundId": 18, "autoDriveSubsidyId": 7 },
+    { "address": "5HVqXH1fJgdd1GdkZ3mHHL1k2mscTr9nNc5y1y6T88dFgT6U", "genesisPrefundId": 19, "autoDriveSubsidyId": 8 },
+    { "address": "5HixHEzUigb4rGx2SqzcdE613YRsJFzgjL7xasMhz7YKQcF3", "genesisPrefundId": 20, "autoDriveSubsidyId": 9 }
+  ]
+}
